@@ -1,47 +1,59 @@
-<img src="./assets/inference-header.svg" width="100%" alt="Shiva Kumar Kavali — AI/ML Researcher working on LLM inference engines and retrieval systems">
+<img width="100%" src="./assets/profile-hero.svg" alt="Shiva Kumar Kavali · AI/ML Researcher · LLM inference engines, retrieval systems and AI agents">
 
 <p align="center">
-  <a href="https://protfolio-orcin-tau.vercel.app"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/shiva-kumar-kavali-b200342a7/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/shivakumarnaidu/"><strong>LeetCode ↗</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:shivakumar867df@gmail.com"><strong>Email</strong></a>
+  <a href="https://protfolio-orcin-tau.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-292549?style=for-the-badge&amp;logo=vercel&amp;logoColor=C3ABFF"></a>
+  <a href="https://www.linkedin.com/in/shiva-kumar-kavali-b200342a7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-173457?style=for-the-badge"></a>
+  <a href="https://leetcode.com/u/shivakumarnaidu/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-30291E?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFB749"></a>
+  <a href="mailto:shivakumar867df@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-123332?style=for-the-badge&amp;logo=gmail&amp;logoColor=79F5DC"></a>
 </p>
 
-I work on **LLM inference engines** and build AI tools that turn technical documents into code. I’m interested in two questions. How quickly can a model serve a request, and how can we check that its answer follows the source?
+I’m **Shiva Kumar Kavali**, an AI/ML researcher in Hyderabad. I work on LLM inference engines and build coding agents that can trace their answers back to the source.
 
-**B.Tech in Artificial Intelligence & Machine Learning** · MVSREC · Hyderabad, India
+**B.Tech in AI & Machine Learning** · MVSREC
 
-## Featured work
+## Selected projects
 
-### [Context-Aware Enterprise Coding Agent](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent)
+<a href="https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent"><img width="100%" src="./assets/profile-agent.svg" alt="01 · Context-Aware Enterprise Coding Agent"></a>
 
-Ask the agent to turn a release policy into a TypeScript function. It retrieves the relevant PDF page, cites the rule, and uses MCP tools to search, write and read back the file in an isolated workspace.
+Turn a PDF policy into a TypeScript function. The agent cites the relevant page, writes the file and reads it back using MCP tools.
 
-| Retrieval on handwritten questions | Retrieval on synthetic questions | Workspace isolation |
-| :--- | :--- | :--- |
-| **17 / 20** expected pages in the top five | **199 / 200** across 100 generated PDFs | **500 / 500** cross-user reads blocked in a local test |
+- **17/20** handwritten questions and **199/200** synthetic questions retrieved the expected page in the top five.
+- **500/500** cross-user reads were blocked in a local test across 100 concurrent workspaces.
 
-[**Try the live demo ↗**](https://shiva-gamma-orcin.vercel.app) &nbsp; · &nbsp; [Architecture](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent#architecture) &nbsp; · &nbsp; [Benchmark methods](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent#benchmarks)
+[**Live demo ↗**](https://shiva-gamma-orcin.vercel.app)　·　[Source](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent)　·　[Benchmarks](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent#benchmarks)
 
-<!-- Replace this section with the inference engine repository and measured results when published. -->
-### LLM Inference Engine · In development
+<br>
 
-My next release will focus on model serving. I plan to report time to first token, generation throughput and memory use alongside the hardware and workload.
+<img width="100%" src="./assets/profile-engine.svg" alt="02 · LLM Inference Engine">
 
-### [CloudPulse](https://github.com/shiva-kumar-1319/CloudPulse)
+**In development** · I’m exploring how model serving affects the wait for the first token, generation speed and memory use.
 
-I used Isolation Forest to detect unusual service behavior and connected those alerts to Kubernetes recovery actions with safety checks.
+<!-- Add the inference engine repository and measurements here when published. -->
 
-## Tools I use
+<br>
 
-| Area | Stack |
-| :--- | :--- |
-| Machine learning | ![Python, PyTorch, TensorFlow, scikit-learn](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn) |
-| Applications and data | ![TypeScript, Next.js, React, FastAPI, PostgreSQL, Supabase](https://skillicons.dev/icons?i=ts,nextjs,react,fastapi,postgres,supabase) |
-| Infrastructure | ![Docker, Kubernetes, Terraform, Prometheus, Grafana, GitHub Actions](https://skillicons.dev/icons?i=docker,kubernetes,terraform,prometheus,grafana,githubactions) |
+<a href="https://github.com/shiva-kumar-1319/CloudPulse"><img width="100%" src="./assets/profile-cloud.svg" alt="03 · CloudPulse"></a>
 
-**AI systems** &nbsp; `pgvector` &nbsp; `FAISS` &nbsp; `Gemini embeddings` &nbsp; `Groq` &nbsp; `MCP`
+I used Isolation Forest to flag unusual service behavior and connected those alerts to automated recovery actions in Kubernetes.
 
-## Algorithms
+[**Explore CloudPulse ↗**](https://github.com/shiva-kumar-1319/CloudPulse)
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-500%2B%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/shivakumarnaidu/) &nbsp; [Codeforces](https://codeforces.com/profile/Kavali_Shiva_Kumar_Naidu) &nbsp; · &nbsp; [CodeChef](https://www.codechef.com/users/shivakumar1319)
+## Tech stack
+
+**Machine learning**　·　Python, PyTorch, TensorFlow, scikit-learn
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn" alt="Python, PyTorch, TensorFlow, scikit-learn" width="196">
+
+**Applications & data**　·　TypeScript, Next.js, FastAPI, PostgreSQL, Supabase
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,fastapi,postgres,supabase" alt="TypeScript, Next.js, FastAPI, PostgreSQL, Supabase" width="246">
+
+**Infrastructure**　·　Docker, Kubernetes, Terraform, Grafana, GitHub Actions
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,grafana,githubactions" alt="Docker, Kubernetes, Terraform, Grafana, GitHub Actions" width="246">
+
+`pgvector`　`FAISS`　`Gemini`　`Groq`　`MCP`
+
+## Competitive programming
+
+[**500+ problems solved on LeetCode ↗**](https://leetcode.com/u/shivakumarnaidu/) · [Codeforces](https://codeforces.com/profile/Kavali_Shiva_Kumar_Naidu) · [CodeChef](https://www.codechef.com/users/shivakumar1319)
