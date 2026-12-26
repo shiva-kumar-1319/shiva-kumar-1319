@@ -13,7 +13,7 @@ I’m **Shiva Kumar Kavali**, an AI/ML researcher in Hyderabad. I work on LLM in
 
 ## Selected projects
 
-<a href="https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent"><img width="100%" src="./assets/profile-agent.svg" alt="01 · Context-Aware Enterprise Coding Agent"></a>
+### [Context-Aware Enterprise Coding Agent](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent)
 
 Turn a PDF policy into a TypeScript function. The agent cites the relevant page, writes the file and reads it back using MCP tools.
 
@@ -22,17 +22,13 @@ Turn a PDF policy into a TypeScript function. The agent cites the relevant page,
 
 [**Live demo ↗**](https://shiva-gamma-orcin.vercel.app)　·　[Source](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent)　·　[Benchmarks](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent#benchmarks)
 
-<br>
-
-<img width="100%" src="./assets/profile-engine.svg" alt="02 · LLM Inference Engine">
+### LLM Inference Engine
 
 **In development** · I’m exploring how model serving affects the wait for the first token, generation speed and memory use.
 
 <!-- Add the inference engine repository and measurements here when published. -->
 
-<br>
-
-<a href="https://github.com/shiva-kumar-1319/CloudPulse"><img width="100%" src="./assets/profile-cloud.svg" alt="03 · CloudPulse"></a>
+### [CloudPulse](https://github.com/shiva-kumar-1319/CloudPulse)
 
 I used Isolation Forest to flag unusual service behavior and connected those alerts to automated recovery actions in Kubernetes.
 
@@ -54,6 +50,16 @@ I used Isolation Forest to flag unusual service behavior and connected those ale
 
 `pgvector`　`FAISS`　`Gemini`　`Groq`　`MCP`
 
-## Competitive programming
+## LeetCode activity
 
-[**500+ problems solved on LeetCode ↗**](https://leetcode.com/u/shivakumarnaidu/) · [Codeforces](https://codeforces.com/profile/Kavali_Shiva_Kumar_Naidu) · [CodeChef](https://www.codechef.com/users/shivakumar1319)
+**11 consecutive months** with submissions from January through November 2026. My longest daily streak was **65 days**.
+
+<a href="https://leetcode.com/u/shivakumarnaidu/"><img width="100%" src="./assets/leetcode-2026.svg" alt="LeetCode calendar from January 1 to December 7, 2026. 1,254 submissions on 316 active days."></a>
+
+| Solved | Easy | Medium | Hard |
+| ---: | ---: | ---: | ---: |
+| **412** | 177 | 231 | 4 |
+
+[LeetCode ↗](https://leetcode.com/u/shivakumarnaidu/) · [Codeforces](https://codeforces.com/profile/Kavali_Shiva_Kumar_Naidu) · [CodeChef](https://www.codechef.com/users/shivakumar1319)
+
+<img width="100%" src="./assets/ocean-footer.svg" alt="">
