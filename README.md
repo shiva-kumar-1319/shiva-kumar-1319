@@ -22,11 +22,15 @@ Turn a PDF policy into a TypeScript function. The agent cites the relevant page,
 
 [**Live demo ↗**](https://shiva-gamma-orcin.vercel.app)　·　[Source](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent)　·　[Benchmarks](https://github.com/shiva-kumar-1319/context-aware-enterprise-coding-agent#benchmarks)
 
-### LLM Inference Engine
+### [LLM Inference Engine](https://github.com/shiva-kumar-1319/LLM-Inference-Engine)
 
-**In development** · I’m exploring how model serving affects the wait for the first token, generation speed and memory use.
+I built a scheduler for Qwen2.5-1.5B that batches decoding and defers prompt processing to keep active streams moving on a single NVIDIA T4.
 
-<!-- Add the inference engine repository and measurements here when published. -->
+- **Burst** — P95 time to first token fell from 7,686.06 to **837.51 ms** (9.18× vs. FIFO).
+- **Pressure** — P95 worst inter-token gap fell from 420.46 to **23.42 ms** (17.95× vs. FIFO).
+- **1,824/1,824** reference tokens matched across three Colab runs per public workload.
+
+[Colab demo](https://colab.research.google.com/github/shiva-kumar-1319/LLM-Inference-Engine/blob/main/notebooks/demo.ipynb) · [Source](https://github.com/shiva-kumar-1319/LLM-Inference-Engine) · [Benchmarks](https://github.com/shiva-kumar-1319/LLM-Inference-Engine#final-colab-results)
 
 ### [CloudPulse](https://github.com/shiva-kumar-1319/CloudPulse)
 
